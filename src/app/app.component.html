@@ -1,0 +1,25 @@
+<!--
+  Tarjeta de Presentación — Centrada
+  Modifica el contenido en las llaves {{ }} desde app.component.ts:
+  - foto, nombreCompleto, asignatura, biografia
+-->
+
+<!-- WRAPPER: ocupa toda la pantalla y centra el contenido -->
+<div class="wrap">
+  
+  <article class="card">
+    <!-- Foto -->
+    <img class="card__photo" [src]="foto" alt="Foto personal" />
+
+    <!-- Nombre -->
+    <h1 class="card__title">{{ nombreCompleto }}</h1>
+
+    <!-- Asignatura -->
+    <span class="card__badge">{{ asignatura }}</span>
+
+    <!-- Biografía -->
+    <p class="card__bio">
+      {{ biografia }}
+    </p>
+  </article>
+</div>
